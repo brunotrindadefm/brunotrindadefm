@@ -13,4 +13,4 @@ Building full-stack web products, mobile integrations, and practical AI agent wo
 
 ## Links
 
-[Portfolio](https://brunotrindade-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/brunotrindadefm) · [bruno.trindadefm@gmail.com](mailto:bruno.trindadefm@gmail.com)
+<a href="https://brunotrindade-portfolio.vercel.app" target="_blank" rel="noopener noreferrer">Portfolio</a> · <a href="https://www.linkedin.com/in/brunotrindadefm" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="mailto:bruno.trindadefm@gmail.com" target="_blank" rel="noopener noreferrer">bruno.trindadefm@gmail.com</a>
