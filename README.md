@@ -9,15 +9,13 @@ Building full-stack web products, mobile integrations, and practical AI agent wo
 | Project | Description |
 | --- | --- |
 | **[Portfolio](https://brunotrindade-portfolio.vercel.app)** · [`brunotrindade-portfolio`](https://github.com/brunotrindadefm/brunotrindade-portfolio) | Next.js App Router portfolio featuring agent-ready `/llms.txt` and `Accept: text/markdown` content negotiation. |
-| **[Kashi](https://kashi-five.vercel.app)** | Personal finance & automated reconciliation platform — native Kotlin Android notification capture → authenticated webhook → parser & classifier → Supabase PostgreSQL (RLS) → Next.js PWA. |
-| **[bgd-cash](https://bgd-cash.web.app)** · [`bgd-cash`](https://github.com/brunotrindadefm/bgd-cash) | Mobile & web personal finance app built with Angular, Ionic, Capacitor (Kotlin `NotificationListenerService`), and Firebase. |
-| **[AgendaVisitasAPI](https://github.com/brunotrindadefm/AgendaVisitasAPI)** | TypeScript & Node.js REST API for property visit scheduling with Clean Architecture, Vitest unit tests, and deterministic timezone-aware business-hours validation. |
+| **[Kashi](https://kashi-five.vercel.app)** *(private repo)* | Personal finance & automated reconciliation platform in daily production use — native Kotlin Android app (`NotificationListener`, offline `WorkManager`, Android Keystore AES-256-GCM) → authenticated webhook → parser & classifier (OFX/CSV/XLSX reconciliation) → Supabase PostgreSQL (enforced RLS) → Next.js & TypeScript PWA. |
 
 ## Core Stack
 
 - **Languages:** TypeScript, JavaScript, C#, Java, Kotlin, SQL
-- **Frontend & Mobile:** Next.js, React, Angular, Ionic, Capacitor, Android (Kotlin)
-- **Backend & Data:** Node.js, .NET, Spring Boot, PostgreSQL, Supabase (RLS), SQL Server, Firebase
+- **Frontend & Mobile:** Next.js, React, Angular, Android (Kotlin)
+- **Backend & Data:** Node.js, .NET, Spring Boot, PostgreSQL, Supabase (RLS), SQL Server
 - **AI & Tooling:** MCP (Model Context Protocol), Context & Harness Engineering, Agent Orchestration, AI-Native SDLC, Azure DevOps
 
 ## Links
